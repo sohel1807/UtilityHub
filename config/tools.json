@@ -20,6 +20,16 @@
     "theme": "black",
     "url": "https://pdf-password-remover-sigma.vercel.app/",
     "enabled": true
+  },
+  {
+    "id": "pdf-merge-and-split",
+    "name": "PDF Merge and Split",
+    "description": "Merge multiple PDF files into one or split a PDF into separate files.",
+    "category": "PDF Tools",
+    "owner": "Engineering Team",
+    "icon": "PDF",
+    "theme": "blue",
+    "url": "https://pdfflow-blush.vercel.app/",
+    "enabled": true
   }
-  
 ]
