@@ -3,5 +3,4 @@ requirements.txt
 config/
 venv/
 __pycache__/
-dist/
 *.py[cod]
