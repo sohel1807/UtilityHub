@@ -1,5 +1,16 @@
 [
   {
+    "id": "pdf-editor",
+    "name": "PDF Editor",
+    "description": "Edit PDF documents and export your updated file.",
+    "category": "PDF Tools",
+    "owner": "Engineering Team",
+    "icon": "PDF",
+    "theme": "red",
+    "url": "https://pdf-editor-local-static.vercel.app/",
+    "enabled": true
+  },
+  {
     "id": "pdf-password-remover",
     "name": "PDF password remover",
     "description": "Remove a password from a PDF and download the unlocked file.",
@@ -7,7 +18,7 @@
     "owner": "Engineering Team",
     "icon": "PDF",
     "theme": "black",
-    "url": "https://pdf-editor-local-static.vercel.app/",
+    "url": "https://pdf-password-remover-sigma.vercel.app/",
     "enabled": true
   }
   
