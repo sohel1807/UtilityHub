@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Find and open useful tools from one simple, searchable hub."
+    />
+    <meta name="theme-color" content="#f5f8f6" />
+    <title>UtilityHub — useful tools, all in one place</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+    <script src="/static/js/config.js"></script>
+    <script src="/static/js/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="UtilityHub home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path
+              d="M8 16.3 13.2 21.5 24.5 10.2"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-name">Utility<span>Hub</span></span>
+      </a>
+      <span class="topbar-note"><span class="status-dot"></span> Your everyday toolkit</span>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A little more focus, every day</p>
+          <h1 id="hero-title">Good tools.<br /><span>Less busywork.</span></h1>
+          <p class="hero-description">
+            A simple directory of your team's web tools. Search by name or category, then open a tool directly.
+          </p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-tile tile-back"><span>✦</span></div>
+          <div class="art-tile tile-front">
+            <span class="art-check">
+              <svg viewBox="0 0 32 32" fill="none">
+                <path d="m8 16 5.3 5.3L24 10.7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="art-lines"><i></i><i></i><i></i></span>
+          </div>
+          <span class="art-sparkle sparkle-one">✳</span>
+          <span class="art-sparkle sparkle-two">·</span>
+        </div>
+      </section>
+
+      <section class="tool-browser" aria-label="Browse utilities">
+        <div class="browser-heading">
+          <div>
+            <p class="section-kicker">THE TOOLKIT</p>
+            <h2>Find your next shortcut</h2>
+          </div>
+          <span id="toolCount" class="tool-count" aria-live="polite">Loading tools…</span>
+        </div>
+
+        <label class="search-box" for="searchInput">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8" />
+            <path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search by tool or task…"
+            autocomplete="off"
+            aria-label="Search utilities"
+          />
+          <span class="search-hint" aria-hidden="true">⌕</span>
+        </label>
+
+        <div id="categories" class="categories" aria-label="Filter by category"></div>
+
+        <div id="toolGrid" class="tool-grid" aria-live="polite" aria-busy="true"></div>
+        <div id="emptyState" class="empty-state" hidden>
+          <span class="empty-emoji" aria-hidden="true">✦</span>
+          <h3>No matching tools</h3>
+          <p>Try a different search or choose another category.</p>
+        </div>
+        <div id="errorState" class="error-state" role="alert" hidden>
+          <span class="error-symbol" aria-hidden="true">!</span>
+          <div>
+            <h3>Tools couldn’t load</h3>
+            <p id="errorMessage">Please check your connection and try again.</p>
+          </div>
+          <button id="retryButton" class="retry-button" type="button">Try again</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="footer-brand" href="/">Utility<span>Hub</span></a>
+      <span class="footer-year">© <span id="footerYear"></span> UtilityHub</span>
+      <p>Made to make the workday a little lighter.</p>
+      <a
+        class="footer-github"
+        href="https://github.com/sohel1807"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="View the UtilityHub GitHub repository"
+      >GitHub repository <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
+</html>

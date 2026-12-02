@@ -1,0 +1,14 @@
+[
+  {
+    "id": "pdf-password-remover",
+    "name": "PDF password remover",
+    "description": "Remove a password from a PDF and download the unlocked file.",
+    "category": "PDF Tools",
+    "owner": "Engineering Team",
+    "icon": "PDF",
+    "theme": "black",
+    "url": "https://pdf-editor-local-static.vercel.app/",
+    "enabled": true
+  }
+  
+]
